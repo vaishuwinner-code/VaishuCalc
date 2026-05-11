@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d89ceb;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: background 0.3s;
+    padding: 10px;
+}
+
+.calculator {
+    background: #d656e1;
+    padding: 20px;
+    border-radius: 15px;
+    width: 330px;
+    max-width: 95vw;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    transition: background 0.3s;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.top-bar h1 {
+    color: white;
+    font-size: 1.8em;
+}
+
+.top-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+#themeToggle,
+#scientificToggle {
+    padding: 8px 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: white;
+    font-size: 1em;
+}
+
+#display {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 2em;
+    text-align: right;
+    background: #222;
+    color: white;
+    outline: none;
+}
+
+#history {
+    height: 60px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+    padding: 5px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 8px;
+    color: white;
+    font-size: 0.9em;
+}
+
+.buttons,
+.scientific-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.scientific-buttons {
+    margin-top: 10px;
+}
+
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    background: #444;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    background: #555;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.operator {
+    background: #ff9500;
+}
+
+.operator:hover {
+    background: #ffb030;
+}
+
+.scientific {
+    background: #5b5bff;
+}
+
+.scientific:hover {
+    background: #7878ff;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Dark Mode */
+
+.dark-mode {
+    background: #111;
+}
+
+.dark-mode .calculator {
+    background: #222;
+}
+
+.dark-mode #history {
+    background: rgba(255,255,255,0.1);
+}
